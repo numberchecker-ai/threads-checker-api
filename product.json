@@ -2,30 +2,17 @@
   "name": "Threads Number Checker API",
   "brand": "NumberChecker",
   "repository": "numberchecker-ai/threads-checker-api",
-  "description": "Asynchronous bulk Threads verification API for NumberChecker.",
+  "description": "Historical examples for Threads Number Checker. The current NumberChecker API reference does not list this integration.",
   "official_site": "https://numberchecker.ai",
-  "landing_page": "https://numberchecker.ai/products/threads-checker",
-  "canonical_docs": "https://docs.numberchecker.ai/threads-checker",
+  "landing_page": null,
+  "canonical_docs": null,
   "base_url": "https://api.numberchecker.ai",
   "auth": {
     "type": "api_key",
     "header": "X-API-Key"
   },
   "mode": "async",
-  "endpoints": {
-    "create_task": {
-      "method": "POST",
-      "path": "/v1/tasks"
-    },
-    "get_task": {
-      "method": "POST",
-      "path": "/v1/gettasks"
-    },
-    "balance": {
-      "method": "GET",
-      "path": "/v1/balance"
-    }
-  },
+  "endpoints": {},
   "input": {
     "format": "text",
     "one_per_line": true,
@@ -43,11 +30,12 @@
       ],
       "product_id": 48,
       "min_billable_numbers": 500,
-      "available": true
+      "status": "historical"
     }
   ],
   "pricing_url": "https://numberchecker.ai/pricing",
   "maintainer": "NumberChecker",
   "license": "MIT",
-  "last_reviewed": "2026-10-30"
+  "last_reviewed": "2026-12-14",
+  "status": "historical"
 }
